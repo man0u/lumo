@@ -1,0 +1,680 @@
+[
+  {
+    "name": "French",
+    "title": "Bonjour, Paris!",
+    "level": "A1 · Beginner",
+    "lang": "fr-FR",
+    "lessons": [
+      {
+        "title": "Greetings",
+        "items": [
+          [
+            "Bonjour",
+            "Hello"
+          ],
+          [
+            "Salut",
+            "Hi (informal)"
+          ],
+          [
+            "Bonsoir",
+            "Good evening"
+          ],
+          [
+            "Au revoir",
+            "Goodbye"
+          ]
+        ]
+      },
+      {
+        "title": "Introducing yourself",
+        "items": [
+          [
+            "Je m’appelle…",
+            "My name is…"
+          ],
+          [
+            "Enchanté",
+            "Nice to meet you (male speaker)"
+          ],
+          [
+            "Je suis…",
+            "I am…"
+          ],
+          [
+            "Et vous ?",
+            "And you? (formal)"
+          ]
+        ]
+      },
+      {
+        "title": "Polite phrases",
+        "items": [
+          [
+            "Merci",
+            "Thank you"
+          ],
+          [
+            "De rien",
+            "You’re welcome"
+          ],
+          [
+            "S’il vous plaît",
+            "Please (formal)"
+          ],
+          [
+            "Excusez-moi",
+            "Excuse me"
+          ]
+        ]
+      },
+      {
+        "title": "At the café",
+        "items": [
+          [
+            "Un café",
+            "A coffee"
+          ],
+          [
+            "L’addition",
+            "The bill"
+          ],
+          [
+            "De l’eau",
+            "Some water"
+          ],
+          [
+            "Je voudrais…",
+            "I would like…"
+          ]
+        ]
+      },
+      {
+        "title": "Getting around",
+        "items": [
+          [
+            "À gauche",
+            "To the left"
+          ],
+          [
+            "À droite",
+            "To the right"
+          ],
+          [
+            "Tout droit",
+            "Straight ahead"
+          ],
+          [
+            "Où est la gare ?",
+            "Where is the station?"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "English",
+    "title": "Words at work",
+    "level": "Advanced",
+    "lang": "en-US",
+    "lessons": [
+      {
+        "title": "Precise vocabulary",
+        "items": [
+          [
+            "Meticulous",
+            "Very careful about details"
+          ],
+          [
+            "Concise",
+            "Brief and clear"
+          ],
+          [
+            "Ambiguous",
+            "Open to several interpretations"
+          ],
+          [
+            "Pragmatic",
+            "Focused on practical results"
+          ]
+        ]
+      },
+      {
+        "title": "Phrasal verbs",
+        "items": [
+          [
+            "Look into",
+            "Investigate"
+          ],
+          [
+            "Put off",
+            "Postpone"
+          ],
+          [
+            "Bring up",
+            "Mention"
+          ],
+          [
+            "Rule out",
+            "Exclude as a possibility"
+          ]
+        ]
+      },
+      {
+        "title": "Word stress",
+        "items": [
+          [
+            "Develop",
+            "de-VEL-op"
+          ],
+          [
+            "Estimate (noun)",
+            "ES-ti-mate"
+          ],
+          [
+            "Engineer",
+            "en-gi-NEER"
+          ],
+          [
+            "Reliable",
+            "re-LI-a-ble"
+          ]
+        ]
+      },
+      {
+        "title": "Vowel sounds",
+        "items": [
+          [
+            "Ship",
+            "Short /ɪ/ as in sit"
+          ],
+          [
+            "Sheep",
+            "Long /iː/ as in see"
+          ],
+          [
+            "Cap",
+            "Open /æ/ as in cat"
+          ],
+          [
+            "Cup",
+            "Central /ʌ/ as in sun"
+          ]
+        ]
+      },
+      {
+        "title": "Natural expressions",
+        "items": [
+          [
+            "On the same page",
+            "In agreement"
+          ],
+          [
+            "In a nutshell",
+            "In brief"
+          ],
+          [
+            "Up in the air",
+            "Undecided"
+          ],
+          [
+            "A long shot",
+            "An unlikely success"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Laravel",
+    "title": "Laravel essentials",
+    "level": "Foundations",
+    "lang": "",
+    "lessons": [
+      {
+        "title": "Web routes",
+        "items": [
+          [
+            "Route::get()",
+            "Register a GET endpoint"
+          ],
+          [
+            "Route::post()",
+            "Register a POST endpoint"
+          ],
+          [
+            "Route::redirect()",
+            "Send visitors to another URL"
+          ],
+          [
+            "Route::view()",
+            "Serve a view directly"
+          ]
+        ]
+      },
+      {
+        "title": "Controllers",
+        "items": [
+          [
+            "index",
+            "List resources"
+          ],
+          [
+            "store",
+            "Save a new resource"
+          ],
+          [
+            "show",
+            "Display one resource"
+          ],
+          [
+            "destroy",
+            "Delete a resource"
+          ]
+        ]
+      },
+      {
+        "title": "Eloquent",
+        "items": [
+          [
+            "find($id)",
+            "Fetch by primary key"
+          ],
+          [
+            "first()",
+            "Get the first result"
+          ],
+          [
+            "count()",
+            "Count matching rows"
+          ],
+          [
+            "get()",
+            "Retrieve matching models"
+          ]
+        ]
+      },
+      {
+        "title": "Validation",
+        "items": [
+          [
+            "required",
+            "Must be present and nonempty"
+          ],
+          [
+            "email",
+            "Check email format"
+          ],
+          [
+            "confirmed",
+            "Check against a confirmation field"
+          ],
+          [
+            "nullable",
+            "Allow a null value"
+          ]
+        ]
+      },
+      {
+        "title": "Artisan",
+        "items": [
+          [
+            "php artisan serve",
+            "Start the development server"
+          ],
+          [
+            "php artisan migrate",
+            "Apply pending migrations"
+          ],
+          [
+            "php artisan route:list",
+            "List routes"
+          ],
+          [
+            "php artisan test",
+            "Run tests"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Go",
+    "title": "Getting started in Go",
+    "level": "Foundations",
+    "lang": "",
+    "lessons": [
+      {
+        "title": "Variables",
+        "items": [
+          [
+            "var n int",
+            "Declare an integer with zero value"
+          ],
+          [
+            "n := 4",
+            "Short declaration inside a function"
+          ],
+          [
+            "const n = 4",
+            "Define a constant"
+          ],
+          [
+            "n++",
+            "Increment n"
+          ]
+        ]
+      },
+      {
+        "title": "Collections",
+        "items": [
+          [
+            "[]int",
+            "Slice of integers"
+          ],
+          [
+            "[3]int",
+            "Array of three integers"
+          ],
+          [
+            "map[string]int",
+            "String keys and integer values"
+          ],
+          [
+            "chan int",
+            "Channel of integers"
+          ]
+        ]
+      },
+      {
+        "title": "Functions",
+        "items": [
+          [
+            "func f()",
+            "Function with no result"
+          ],
+          [
+            "func f() int",
+            "Function returning an integer"
+          ],
+          [
+            "func f(n int)",
+            "Function taking an integer"
+          ],
+          [
+            "func f() (int, error)",
+            "Function returning two values"
+          ]
+        ]
+      },
+      {
+        "title": "Flow control",
+        "items": [
+          [
+            "break",
+            "Exit the innermost loop or switch"
+          ],
+          [
+            "continue",
+            "Skip to the next iteration"
+          ],
+          [
+            "return",
+            "Leave the function"
+          ],
+          [
+            "defer",
+            "Schedule a call for function exit"
+          ]
+        ]
+      },
+      {
+        "title": "Concurrency",
+        "items": [
+          [
+            "go f()",
+            "Start a goroutine"
+          ],
+          [
+            "ch <- n",
+            "Send a value"
+          ],
+          [
+            "<-ch",
+            "Receive a value"
+          ],
+          [
+            "close(ch)",
+            "Signal no more sends"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rust",
+    "title": "Think in Rust",
+    "level": "Foundations",
+    "lang": "",
+    "lessons": [
+      {
+        "title": "Bindings",
+        "items": [
+          [
+            "let x = 1",
+            "Immutable binding"
+          ],
+          [
+            "let mut x = 1",
+            "Mutable binding"
+          ],
+          [
+            "const X: i32 = 1",
+            "Compile-time constant"
+          ],
+          [
+            "let _ = 1",
+            "Ignore a value"
+          ]
+        ]
+      },
+      {
+        "title": "Types",
+        "items": [
+          [
+            "u8",
+            "Unsigned 8-bit integer"
+          ],
+          [
+            "i32",
+            "Signed 32-bit integer"
+          ],
+          [
+            "bool",
+            "Truth value"
+          ],
+          [
+            "char",
+            "Unicode scalar value"
+          ]
+        ]
+      },
+      {
+        "title": "Ownership",
+        "items": [
+          [
+            "&x",
+            "Shared borrow"
+          ],
+          [
+            "&mut x",
+            "Exclusive mutable borrow"
+          ],
+          [
+            "x.clone()",
+            "Explicit clone"
+          ],
+          [
+            "drop(x)",
+            "Consume x and drop it"
+          ]
+        ]
+      },
+      {
+        "title": "Collections",
+        "items": [
+          [
+            "Vec<T>",
+            "Growable vector"
+          ],
+          [
+            "[T; 3]",
+            "Fixed array"
+          ],
+          [
+            "&[T]",
+            "Borrowed slice"
+          ],
+          [
+            "HashMap<K, V>",
+            "Key-value map"
+          ]
+        ]
+      },
+      {
+        "title": "Error handling",
+        "items": [
+          [
+            "Some(x)",
+            "Present optional value"
+          ],
+          [
+            "None",
+            "Absent optional value"
+          ],
+          [
+            "Ok(x)",
+            "Successful result"
+          ],
+          [
+            "Err(e)",
+            "Failed result"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Elixir",
+    "title": "Functional foundations",
+    "level": "Foundations",
+    "lang": "",
+    "lessons": [
+      {
+        "title": "Basic values",
+        "items": [
+          [
+            ":hello",
+            "Atom"
+          ],
+          [
+            "\"hello\"",
+            "String"
+          ],
+          [
+            "[1, 2]",
+            "List"
+          ],
+          [
+            "{1, 2}",
+            "Tuple"
+          ]
+        ]
+      },
+      {
+        "title": "Pattern matching",
+        "items": [
+          [
+            "{x, _} = {1, 2}",
+            "Bind x to 1"
+          ],
+          [
+            "[x | _] = [3, 4]",
+            "Bind x to 3"
+          ],
+          [
+            "{:ok, x} = {:ok, 5}",
+            "Bind x to 5"
+          ],
+          [
+            "[x] = []",
+            "Raise a match error"
+          ]
+        ]
+      },
+      {
+        "title": "Functions",
+        "items": [
+          [
+            "def",
+            "Public function"
+          ],
+          [
+            "defp",
+            "Private function"
+          ],
+          [
+            "fn",
+            "Anonymous function"
+          ],
+          [
+            "|>",
+            "Pipe into the first argument"
+          ]
+        ]
+      },
+      {
+        "title": "Enumeration",
+        "items": [
+          [
+            "Enum.map",
+            "Transform each element"
+          ],
+          [
+            "Enum.filter",
+            "Keep matching elements"
+          ],
+          [
+            "Enum.reduce",
+            "Combine elements with an accumulator"
+          ],
+          [
+            "Enum.take",
+            "Select a number of elements"
+          ]
+        ]
+      },
+      {
+        "title": "Processes",
+        "items": [
+          [
+            "self()",
+            "Get the current PID"
+          ],
+          [
+            "spawn(fn -> :ok end)",
+            "Start a process"
+          ],
+          [
+            "send(pid, :hi)",
+            "Send a message"
+          ],
+          [
+            "receive",
+            "Wait for a matching message"
+          ]
+        ]
+      }
+    ]
+  }
+]
